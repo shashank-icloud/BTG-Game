@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Beyond The Galaxy",
+    "slug": "BTG-Game",
+    "version": "1.0.0",
+  "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0e1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.btg.game"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0e1a"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.btg.game"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

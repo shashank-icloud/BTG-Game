@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Expo",
+            "type": "shell",
+            "command": "npm start"
+        },
+        {
+            "label": "Run iOS",
+            "type": "shell",
+            "command": "npm run ios"
+        },
+        {
+            "label": "Run Android",
+            "type": "shell",
+            "command": "npm run android"
+        }
+    ]
+}
